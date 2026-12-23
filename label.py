@@ -4,7 +4,7 @@ max_weight = 50.00
 pallet = []
 while True:
     weight_text = input("Bitte geben Sie das Bruttogewicht in kg ein: ")
-    if weight_text == "fertig":
+    if weight_text.strip().lower() == "fertig":
         print("keine mehr Etiket gedruckt werden.")
         break
     try:
@@ -28,3 +28,10 @@ while True:
         pallet.append(net_weight)
         print(f"Anzahl der Artikel: {len(pallet)}")
         print(f"Gesamtnetto: {sum(pallet):.2f} kg")
+if len(pallet) == 0:
+    print("pallet ist leer. Kein Palettenlabel gedruckt.")
+else:
+    print(f"Artikel: {product}")
+    print(f"Anzahl der Artikel auf der Palette: {len(pallet)}")
+    print(f"Gesamtnetto auf der Palette: {sum(pallet):.2f} kg")
+    print("Palettenlabel gedruckt.")
