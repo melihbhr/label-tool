@@ -1,4 +1,4 @@
-product = "rohr 20 mm"
+product = "Rohr 20 mm"
 tare_weight = 0.35 
 max_weight = 50.00
 pallet_number = 1
